@@ -1,0 +1,71 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  transition: background 0.5s ease, color 0.5s ease;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 50px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 40px;
+}
+
+#theme-switcher-button {
+  padding: 12px 25px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 50px;
+  background: #ff7e5f;
+  color: #fff;
+}
+
+#theme-dropdown {
+  margin-top: 15px;
+  list-style: none;
+  padding: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 180px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  position: absolute;
+  z-index: 100;
+  opacity: 0;
+  transform: translateY(-20px);
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+#theme-dropdown.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+#theme-dropdown li {
+  padding: 10px 15px;
+  cursor: pointer;
+  background: #fff;
+  transition: background 0.3s;
+}
+
+#theme-dropdown li:hover {
+  background: #ff7e5f;
+  color: #fff;
+}
+
+#status {
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+/* Themes */
+body.theme-light { background-color: #ffffff; color: #333; }
+body.theme-dark { background-color: #1a1a1a; color: #fff; }
+body.theme-sunset { background-color: #ff9966; color: #fff0e5; }
+body.theme-ocean { background-color: #2BC0E4; color: #033E6B; }
+body.theme-forest { background-color: #2C7744; color: #E1F7D5; }
